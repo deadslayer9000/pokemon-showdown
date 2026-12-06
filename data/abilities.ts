@@ -2837,9 +2837,9 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 				return null;
 			}
 		},
-		onEnd(pokemon) {
+		/*onEnd(pokemon) {
 			pokemon.removeVolatile("flashfire");
-		},
+		},*/ // removed to ensure flash fire stays after megaing
 		condition: {
 			noCopy: true, // doesn't get copied by Baton Pass
 			onStart(target) {
@@ -2847,14 +2847,14 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 			},
 			onModifyAtkPriority: 5,
 			onModifyAtk(atk, attacker, defender, move) {
-				if (move.type === "Fire" && attacker.hasAbility("flashfire")) {
+				if (move.type === "Fire" /*&& attacker.hasAbility("flashfire")*/) {
 					this.debug("Flash Fire boost");
 					return this.chainModify(1.5);
 				}
 			},
 			onModifySpAPriority: 5,
 			onModifySpA(atk, attacker, defender, move) {
-				if (move.type === "Fire" && attacker.hasAbility("flashfire")) {
+				if (move.type === "Fire" /*&& attacker.hasAbility("flashfire")*/) {
 					this.debug("Flash Fire boost");
 					return this.chainModify(1.5);
 				}
@@ -3538,7 +3538,7 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 		onResidualSubOrder: 3,
 		onResidual(pokemon) {
 			for (const allyActive of pokemon.adjacentAllies()) {
-				if (allyActive.status && this.randomChance(3, 10)) {
+				if (allyActive.status && this.randomChance(5, 10)) {
 					this.add("-activate", pokemon, "ability: Healer");
 					allyActive.cureStatus();
 				}
@@ -4737,9 +4737,9 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 		num: 104,
 	},
 	monarchspole: {
-		onModifyMove(move) {
+		/*onModifyMove(move) {
 			delete move.flags["contact"];
-		},
+		},*///lost in ms10
 		onSourceAfterFaint(length, target, source, effect) {
 			if (effect && effect.effectType === "Move") {
 				this.boost({ spe: length }, source);
@@ -7751,6 +7751,7 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 		onModifyMove(move) {
 			// most of the implementation is in Battle#getTarget
 			move.tracksTarget = move.target !== "scripted";
+			move.flags.bypasssub = 1; //added in ms10 patch
 		},
 		flags: {},
 		name: "Stalwart",
@@ -8613,7 +8614,7 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 					attacker.status === "tox") &&
 				move.category === "Physical"
 			) {
-				return this.chainModify(1.5);
+				return this.chainModify(2	);
 			}
 		},
 		flags: {},
@@ -10700,7 +10701,7 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 				move.category !== "Status" &&
 				!source.isGrounded() &&
 				target.isGrounded() &&
-				source.hasType(move.type)
+				source.hasType(move.type) || move.id === 'technobeam'
 			) {
 				this.debug("Afterburner boost");
 				return this.chainModify([5325, 4096]);
