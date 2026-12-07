@@ -507,4 +507,51 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
 		inherit: true,
 		isNonstandard: null,
 	},
+	titanbuster: {
+		inherit: true,
+		basePower: 0,
+		basePowerCallback(pokemon, target) {
+			const targetWeight = target.getWeight();
+			let bp;
+			if (targetWeight >= 2000) {
+				bp = 120;
+			} else if (targetWeight >= 1000) {
+				bp = 100;
+			} else if (targetWeight >= 500) {
+				bp = 80;
+			} else if (targetWeight >= 250) {
+				bp = 60;
+			} else if (targetWeight >= 100) {
+				bp = 40;
+			} else {
+				bp = 20;
+			}
+			this.debug(`BP: ${bp}`);
+			return bp;
+		},
+	},
+	screech: {
+		inherit: true,
+		accuracy: 85,
+	},
+	rockslide: {
+		inherit: true,
+		accuracy: 90,
+		secondary: {
+			chance: 30,
+			volatileStatus: 'flinch',
+		}
+	},
+	steelwing: {
+		inherit: true,
+		accuracy: 90,
+	},
+	metalsound: {
+		inherit: true,
+		accuracy: 85
+	},
+	frostbreath: {
+		inherit: true,
+		accuracy: 90,
+	},
 };
