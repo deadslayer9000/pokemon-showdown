@@ -85,7 +85,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		'Eternatus', 'Etherion', 'Flutter Mane', 'Flygon-Mega', 'Garchomp', 'Garchomp-Delta', 'Genesect', 'Gengar-Mega', 'Giratina', 'Giratina-Origin', 'Goolossal', 'Gouging Fire', 'Greninja-Delta-Ash',
 		'Greninja-Mega', 'Groudon', 'Ho-Oh', 'Hoopa-Delta', 'Hoopa-Delta-Unbound', 'Hoopa-Omega', 'Hoopa-Omega-Unbound', 'Iron Bundle', 'Iron Moon', 'Iron Storm', 'Iron Pilot', 'Iron Revival', 'Iron Shades',
 		'Kangaskhan-Mega', 'Kartana', 'Keldeo-Delta-Mega', 'Komala', 'Kyogre', 'Koraidon', 'Kyurem', 'Kyurem-Black', 'Kyurem-Original', 'Kyurem-White', 'Landorus-Incarnate', 'Lilligant-Hisui', 'Lopunny-Delta',
-		'Lucario-Delta-Bond', 'Lucario-Mega', 'Lucario-Mega-Z', 'Lugia', 'Lunala', 'Magearna', 'Magirigus', 'Malevorus', 'Malevorus-Therian', 'Manaphy', 'Marshadow', 'Meloetta-Delta', 'Meloetta-Omega',
+		'Lucario-Delta + Aura Bond', 'Lucario-Mega', 'Lucario-Mega-Z', 'Lugia', 'Lunala', 'Magearna', 'Magirigus', 'Malevorus', 'Malevorus-Therian', 'Manaphy', 'Marshadow', 'Meloetta-Delta', 'Meloetta-Omega',
 		'Meowscarada-Delta', 'Metagross-Mega', 'Mewthree', 'Mewtwo', 'Miraidon', 'Musharna-Unbound', 'Naganadel', 'Necromauser-Mega', 'Necrozma-Dusk-Mane', 'Necrozma-Dawn-Wings', 'Ninetales-Alola', 'Ogerpon', 
 		'Palkia', 'Palkia-Origin', 'Pheromosa', 'Porygon Z', 'Radiant Moon', 'Raging Bolt', 'Raichu-Mega-X', 'Raichu-Mega-Y', 'Rayquaza', 'Reshiram', 'Rising Phoenix', 'Salamence-Mega', 'Savage Scar', 'Shaymin-Delta-Sky',
 		'Shaymin-Sky', 'Silvally', 'Solgaleo', 'Spectrier', 'Spiritomb-Unbound', 'Staraptor-Mega', 'Striding Sun', 'Tangled-Time', 'Tapu Kehe', 'Tapu Koko', 'Tapu Lele', 'Terapagos', 'Terapagos-ATOM',
