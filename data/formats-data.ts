@@ -1741,7 +1741,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		natDexTier: "B-",
 	},
 	torchic: {
-		tier: "NFE",
+		tier: "LC",
 	},
 	combusken: {
 		tier: "NFE",
@@ -8024,5 +8024,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	melmetaldelta: {
 		tier: "UU",
 		natDexTier: "A-",
-	}
+	},
+	torchicdelta: {
+		tier: "LC",
+		natDexTier: "LC",
+	},
 };
