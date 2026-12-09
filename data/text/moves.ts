@@ -1717,6 +1717,10 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 			desc: "If the target lost HP, the user takes recoil damage equal to 1/4 the HP lost by the target, rounded down, but not less than 1 HP. If this move breaks the target's substitute, the user does not take any recoil damage.",
 		},
 	},
+	doublefrostpulse: {
+		name: "Double Frost Pulse",
+		shortDesc: "Hits twice. Ignores substitute and screens."
+	},
 	doublehit: {
 		name: "Double Hit",
 		desc: "Hits twice. If the first hit breaks the target's substitute, it will take damage for the second hit.",

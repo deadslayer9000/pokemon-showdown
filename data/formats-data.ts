@@ -8013,4 +8013,16 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "UU",
 		natDexTier: "Uber",
 	},
+	blazikendelta: {
+		tier: "UU",
+		natDexTier: "A-",
+	},
+	lucariodelta: {
+		tier: "UU",
+		natDexTier: "A-",
+	},
+	melmetaldelta: {
+		tier: "UU",
+		natDexTier: "A-",
+	}
 };
