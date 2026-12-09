@@ -28567,5 +28567,17 @@ export const Moves: import("../sim/dex-moves").MoveDataTable = {
 		target: "normal",
 		type: "Ice",
 		multiaccuracy: true,
-	}
+	},
+	doublefrostpulse: {
+		num: -164,
+		accuracy: 100,
+		basePower: 45,
+		category: "Special",
+		name: "Double Frost Pulse",
+		pp: 10,
+		priority: 0,
+		flags: {protect: 1, mirror: 1, metronome: 1, pulse: 1},
+		target: "normal",
+		type: "Ice",
+	},
 };
