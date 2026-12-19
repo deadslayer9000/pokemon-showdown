@@ -4,7 +4,6 @@ inherit: 'gen9',
     init() {
 		delete this.modData("Learnsets", "emboar").learnset.slackoff;
 		delete this.modData("Learnsets", "beedrill").learnset.roost;
-		delete this.modData("Learnsets", "hydreigon").learnset.roost;
 		delete this.modData("Learnsets", "umbreon").learnset.playrough;
 		delete this.modData("Learnsets", "leafeon").learnset.playrough;
 		delete this.modData("Learnsets", "glaceon").learnset.playrough;
