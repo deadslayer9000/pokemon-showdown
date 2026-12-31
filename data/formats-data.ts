@@ -2815,7 +2815,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	abomasnow: {
 		tier: "ZU",
 		doublesTier: "DUU",
-		natDexTier: "C",
+		natDexTier: "D",
 	},
 	abomasnowmega: {
 		isNonstandard: "Past",
@@ -2899,7 +2899,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	regigigas: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "D",
+		natDexTier: "A",
 	},
 	giratina: {
 		tier: "Uber",
@@ -2952,7 +2952,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	victini: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	snivy: {
 		tier: "LC",
@@ -3168,7 +3168,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	seismitoad: {
 		isNonstandard: "Past",
 		tier: "Illegal",
-		natDexTier: "D",
+		natDexTier: "C",
 	},
 	throh: {
 		isNonstandard: "Past",
@@ -3392,7 +3392,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	cinccino: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "C",
+		natDexTier: "B",
 	},
 	gothita: {
 		tier: "LC",
@@ -3414,7 +3414,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	reuniclus: {
 		tier: "NU",
 		doublesTier: "(DUU)",
-		natDexTier: "D",
+		natDexTier: "C",
 	},
 	ducklett: {
 		tier: "LC",
@@ -3468,7 +3468,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	amoonguss: {
 		tier: "UU",
 		doublesTier: "DOU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	frillish: {
 		isNonstandard: "Past",
@@ -4602,7 +4602,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	minior: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "D",
+		natDexTier: "C",
 	},
 	komala: {
 		tier: "ZU",
@@ -4699,7 +4699,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	solgaleo: {
 		tier: "OU",
 		doublesTier: "DUber",
-		natDexTier: "A",
+		natDexTier: "S",
 	},
 	lunala: {
 		tier: "Uber",
@@ -4993,7 +4993,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	appletun: {
 		tier: "ZU",
 		doublesTier: "(DUU)",
-		natDexTier: "C",
+		natDexTier: "D",
 	},
 	appletungmax: {
 		isNonstandard: "Past",
@@ -6263,7 +6263,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	zapeon: {
 		tier: "OU",
-		natDexTier: "S",
+		natDexTier: "A",
 	},
 	molteon: {
 		tier: "UU",
@@ -6363,15 +6363,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	latiasdelta: {
 		tier: "OU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	latiasdeltamega: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	latiosdelta: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	latiosdeltamega: {
 		tier: "UU",
@@ -6731,7 +6731,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	ambipomultra: {
 		tier: "UU",
-		natDexTier: "B",
+		natDexTier: "A-",
 	},
 	ironworld: {
 		tier: "UU",
@@ -6799,7 +6799,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	tinkatongamma: {
 		tier: "OU",
-		natDexTier: "A",
+		natDexTier: "S",
 	},
 	tinkatinkdelta: {
 		tier: "LC",
@@ -6883,7 +6883,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	rogueprince: {
 		tier: "RU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	charmanderdelta: {
 		tier: "LC",
@@ -6927,7 +6927,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	ancientgene: {
 		tier: "OU",
-		natDexTier: "A",
+		natDexTier: "A-",
 	},
 	corsoladelta: {
 		tier: "LC",
@@ -7023,7 +7023,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	victinidelta: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	hoothootdelta: {
 		tier: "LC",
@@ -7716,7 +7716,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	gardevoiratommega: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "S",
 	},
 	galladeatom: {
 		tier: "UU",
@@ -7791,7 +7791,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	trapinchatom: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 		doublesTier: "DUU",
 	},
 	calyrexwave: {
@@ -7847,7 +7847,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	ampharia: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	azelfomega: {
 		tier: "UU",
@@ -7943,11 +7943,11 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	guilloqueen: {
 		tier: "OU",
-		natDexTier: "A",
+		natDexTier: "A-",
 	},
 	darkraiatom: {
 		tier: "OU",
-		natDexTier: "S",
+		natDexTier: "A",
 	},
 	chiyudelta: {
 		tier: "UU",
@@ -7991,15 +7991,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	empoleondelta: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "B",
 	},
 	ironhelix: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "A",
 	},
 	dragetsumega: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "A",
 	},
 	kubfudelta: {
 		tier: "LC",
@@ -8007,7 +8007,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	urshifudelta: {
 		tier: "OU",
-		natDexTier: "A-",
+		natDexTier: "A",
 	},
 	regigigasprimal: {
 		tier: "UU",
@@ -8017,7 +8017,15 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "UU",
 		natDexTier: "A-",
 	},
+	blazikendeltabond: {
+		tier: "OU",
+		natDexTier: "S",
+	},
 	lucariodelta: {
+		tier: "UU",
+		natDexTier: "C",
+	},
+	lucariodeltabond: {
 		tier: "UU",
 		natDexTier: "A-",
 	},
@@ -8029,4 +8037,41 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "LC",
 		natDexTier: "LC",
 	},
+	kingdrabond: {
+		tier: "OU",
+		natDexTier: "A",
+	},
+	tinkatonbond: {
+		tier: "OU",
+		natDexTier: "A",
+	},
+	torterrabond: {
+		tier: "UU",
+		natDexTier: "A-",
+	},
+	gliscorbond: {
+		tier: "UU",
+		natDexTier: "A-",
+	},
+	vikavoltbond: {
+		tier: "UU",
+		natDexTier: "B",
+	},
+	luxraybond: {
+		tier: "UU",
+		natDexTier: "B",
+	},
+	reuniclusbond: {
+		tier: "UU",
+		natDexTier: "B",
+	},
+	crawdauntbond: {
+		tier: "UU",
+		natDexTier: "B",
+	},
+	cinccinobond: {
+		tier: "NU",
+		 natDexTier: "B",
+	},
+	
 };
