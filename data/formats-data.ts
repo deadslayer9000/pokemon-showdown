@@ -8073,5 +8073,34 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "NU",
 		 natDexTier: "B",
 	},
-	
+	tinkatonmachina: {
+		tier: "Illegal",
+	},
+	gliscorfang: {
+		tier: "Illegal",
+	},
+	kingdracoral: {
+		tier: "Illegal",
+	},
+	cinccinocharm: {
+		tier: "Illegal",
+	},
+	luxrayprowl: {
+		tier: "Illegal",
+	},
+	reunicluscell: {
+		tier: "Illegal",
+	},
+	vikavoltamp: {
+		tier: "Illegal",
+	},
+	torterrastrata: {
+		tier: "Illegal",
+	},
+	blazikendeltagrace: {
+		tier: "Illegal",
+	},
+	lucariodeltaaura: {
+		tier: "Illegal",
+	},
 };
